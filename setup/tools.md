@@ -105,5 +105,19 @@
 
 ---
 
-Aqui está el script donde instalar todas las herramientas: tools/ciberseguridad.sh el proceso es simple, descargar el archivo y ejecutar el archivo con ./ciberseguridad.sh
+---
 
+# Script de instalación de herramientas de ciberseguridad
+
+Aquí está el script donde instalar todas las herramientas:
+
+**`tools/ciberseguridad.sh`**
+1. **Descargar el archivo**  
+2. Darle permisos de ejecución:  
+   ```bash
+   chmod +x ciberseguridad.sh
+   ```
+3. **Ejecutarlo** con:  
+   ```bash
+   ./ciberseguridad.sh
+   ```
