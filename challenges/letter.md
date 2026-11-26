@@ -1,7 +1,6 @@
 # [Letter Room](https://tryhackme.com/room/letter)
 
-It's just another Monday morning on your mail delivery route when an unusual letter catches your eye. The envelope is battered, riddled with holes as if it's been through a storm. 
-The address is barely legible, and your coworkers at the post office wave it off as a lost cause.
+The starting point is a damaged envelope with an almost unreadable address, plus a newspaper clipping and a short note in French. The goal is to find out where the letter was going and who the note is talking about.
 
 Task Files:  
 <img width="1448" height="1086" alt="letter" src="https://github.com/user-attachments/assets/247a7df1-35b4-4c49-b894-bf7c8ca8a5d0" />  

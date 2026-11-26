@@ -1,12 +1,10 @@
-# Data Representation - TryHackMe
-I just completed [Data Representation](https://tryhackme.com/room/datarepresentation?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=linkedin&sharerId=687937a5488df707cc460ae1) room on TryHackMe! 
+# Data Representation — TryHackMe
 
-*Important*:
-- Decimal (Base-10) system: This is the system we use in our everyday life.
-- Binary (Base-2) system: Computers understand two states, which are encoded as 0 and 1.
-- Hexadecimal (Base-16) system: Every 4 binary digits (bits) can be grouped as one hexadecimal digit. A hexadecimal digit ranges between 0 and F.
-- Octal (Base-8) system: Every 3 binary digits (bits) can be grouped as one octal digit. An octal digit ranges between 0 and 7. This one is less commonly encountered on computer systems.
-Moreover, we learned how a color can be represented. We covered:
-- Bit: It is short for binary digit, and it can be either 0 or 1.
-- Byte: On modern systems, a byte is 8 bits. It is also referred to as an octet.
-- Hex color: A color is represented as a combination of red, green, and blue on computer systems. If one byte is assigned for each of the primary colors (red, green, and blue), we can get more than 16 million color combinations.
+Room: [Data Representation](https://tryhackme.com/room/datarepresentation)
+
+## What I learned
+
+- **Decimal (base 10)** is the system we use every day; **binary (base 2)** is what the computer actually works with: two states, 0 and 1.
+- **Hexadecimal (base 16)** is a shortcut for binary: every 4 bits become one digit from 0 to F. **Octal (base 8)** does the same with groups of 3 bits (0–7), but it shows up much less.
+- A **bit** is a single 0 or 1; a **byte** (or octet) is 8 bits.
+- Colours are stored as red, green and blue values. With one byte per channel there are 256 × 256 × 256 ≈ 16.7 million combinations, which is why web colours are written as 6 hex digits, e.g. `#1F6FEB`.
