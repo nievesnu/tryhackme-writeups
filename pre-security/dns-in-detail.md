@@ -13,15 +13,15 @@ Finds:
 
 <br>
 
-| Record | Significado |
+| Record | Meaning |
 |--------|-------------|
 | A | IPv4 address |
 | AAAA | IPv6 address |
-| CNAME | Alias hacia otro dominio |
-| MX | Mail Exchange (servidor de correo) |
+| CNAME | Alias to another domain |
+| MX | Mail Exchange (mail server) |
 | NS | Nameserver autoritativo |
-| TXT | Información arbitraria (SPF, verificación) |
-| SOA | Start of Authority (configuración de zona) |
+| TXT | Arbitrary text (SPF, verification) |
+| SOA | Start of Authority (zone settings) |
 | PTR | Reverse lookup (IP → dominio) |
 
 <br>

@@ -12,25 +12,25 @@ Finds:
 - Concepts: CRUD, status codes, headers, cookies & certificate validation.  
 - Detected invalid certificate on the mock webpage.  
 - Reviewed how browsers interpret Content-Length, protocol versions, and secure transport.  
-- Identified correct HTTP methods for creation, update, deletion y lectura.  
-- Inspected raw request/response structure y metadata esencial.  
+- Identified correct HTTP methods for creation, update, deletion and reading.  
+- Inspected raw request/response structure and its key metadata.  
 
 <details>
-<summary><strong>📘 HTTP Status Codes (Tabla Simplificada)</strong></summary>
+<summary><strong>📘 HTTP Status Codes (Quick Reference)</strong></summary>
 
 <br>
 
-| Código     | Significado                                      |
+| Code       | Meaning                                          |
 |------------|--------------------------------------------------|
-| 201    | Created — recurso creado correctamente           |
-| 404    | Page Not Found — recurso no existe               |
-| 503    | Service Unavailable — servidor saturado          |
-| 401    | Not Authorised — requiere autenticación          |
-| 100–199| Info — continuar petición                        |
-| 200–299| Success — todo OK                                |
-| 300–399| Redirect — recurso movido                        |
-| 400–499| Client Error — error del cliente                 |
-| 500–599| Server Error — error del servidor                |
+| 201    | Created — resource created successfully           |
+| 404    | Page Not Found — resource does not exist               |
+| 503    | Service Unavailable — server overloaded          |
+| 401    | Not Authorised — authentication required          |
+| 100–199| Info — continue the request                        |
+| 200–299| Success — all good                                |
+| 300–399| Redirect — resource moved                        |
+| 400–499| Client Error — client-side error                 |
+| 500–599| Server Error — server-side error                |
 | 200    | OK                                               |
 | 301    | Moved Permanently                                |
 | 302    | Found (redirect temporal)                        |
@@ -61,19 +61,19 @@ Headers: browser being used → User-Agent, type of returned data → Content-Ty
 ---
 ### Making Requests  
 GET /room → THM{YOU'RE_IN_THE_ROOM}  
-URL resultante: `http://tryhackme.com/room`  
+Resulting URL: `http://tryhackme.com/room`  
 
 GET /blog?id=1 → THM{YOU_FOUND_THE_BLOG}  
-URL resultante: `http://tryhackme.com/blog?id=1`  
+Resulting URL: `http://tryhackme.com/blog?id=1`  
 
 DELETE /user/1 → THM{USER_IS_DELETED}  
-URL resultante: `http://tryhackme.com/user/1`  
+Resulting URL: `http://tryhackme.com/user/1`  
 
-PUT /user/2 con username=admin → THM{USER_HAS_UPDATED}  
-URL resultante: `http://tryhackme.com/user/2`  
+PUT /user/2 with username=admin → THM{USER_HAS_UPDATED}  
+Resulting URL: `http://tryhackme.com/user/2`  
 
-POST /login con username=thm & password=letmein → THM{LOGIN_SUCCESS}  
-URL resultante: `http://tryhackme.com/login`  
+POST /login with username=thm & password=letmein → THM{LOGIN_SUCCESS}  
+Resulting URL: `http://tryhackme.com/login`  
 
 </details>
 This room covered: HTTP fundamentals, CRUD methods, HTTPS validation, certificate errors, headers, cookies, and how clients interpret protocol versions and responses.

@@ -1,121 +1,122 @@
-# Paquetes de Ciberseguridad / Criptografía
+# Cyber Security / Cryptography Packages
 
-## Herramientas de Pentesting / CTF
+## Pentesting / CTF tools
 
 - **dirb** — [https://tools.kali.org/web-applications/dirb](https://tools.kali.org/web-applications/dirb)  
-  Escáner de directorios y rutas ocultas en aplicaciones web.
+  Scans web applications for hidden directories and paths.
 
 - **john** — [https://www.openwall.com/john/](https://www.openwall.com/john/)  
-  Cracker de contraseñas, útil para claves RSA, hashes, etc.
+  Password cracker, useful for RSA keys, hashes, etc.
 
 - **john-data** — [https://www.openwall.com/john/](https://www.openwall.com/john/)  
-  Diccionarios y formatos para John The Ripper.
+  Wordlists and formats for John the Ripper.
 
 - **gpg** — [https://gnupg.org/](https://gnupg.org/)  
-  Criptografía de clave pública, firmas, cifrado de archivos.
+  Public-key cryptography, signatures and file encryption.
 
 - **gpg-agent** — [https://gnupg.org/](https://gnupg.org/)  
-  Manejo de claves privadas y sesiones GPG.
+  Handles private keys and GPG sessions.
 
 - **gpgv** — [https://gnupg.org/](https://gnupg.org/)  
-  Verificación de firmas digitales.
+  Verifies digital signatures.
 
 - **gpgsm** — [https://gnupg.org/](https://gnupg.org/)  
-  Manejo de certificados X.509 y S/MIME.
+  Handles X.509 certificates and S/MIME.
 
 - **dirmngr** — [https://gnupg.org/](https://gnupg.org/)  
-  Descarga y gestión de listas de revocación y certificados.
+  Downloads and manages certificates and revocation lists.
 
 ---
 
-## Criptografía / Seguridad del sistema
+## Cryptography / system security
 
 - **libgcrypt20** — [https://gnupg.org/software/libgcrypt/](https://gnupg.org/software/libgcrypt/)  
-  Biblioteca criptográfica usada por GPG y otras herramientas.
+  Crypto library used by GPG and other tools.
 
 - **libgnutls30** — [https://www.gnutls.org/](https://www.gnutls.org/)  
-  Implementación de TLS/SSL.
+  TLS/SSL implementation.
 
 - **libfido2-1** — [https://github.com/Yubico/libfido2](https://github.com/Yubico/libfido2)  
-  Autenticación FIDO2/WebAuthn.
+  FIDO2/WebAuthn authentication.
 
 - **libargon2-1** — [https://github.com/P-H-C/phc-winner-argon2](https://github.com/P-H-C/phc-winner-argon2)  
-  Algoritmo de hashing seguro para contraseñas.
+  Secure password-hashing algorithm.
 
 - **libcrypt1** — [https://man7.org/linux/man-pages/man3/crypt.3.html](https://man7.org/linux/man-pages/man3/crypt.3.html)  
-  Funciones de hashing y cifrado clásicas.
+  Classic hashing and encryption functions.
 
 - **libcryptsetup12** — [https://gitlab.com/cryptsetup/cryptsetup](https://gitlab.com/cryptsetup/cryptsetup)  
-  Backend para LUKS (cifrado de discos).
+  Backend for LUKS disk encryption.
 
 - **libssl (via libcurl/gnutls)** — [https://www.openssl.org/](https://www.openssl.org/)  
-  Criptografía para HTTPS, TLS, certificados.
+  Cryptography for HTTPS, TLS and certificates.
 
 ---
 
-## Análisis forense / manipulación de archivos
+## Forensics / file handling
 
 - **libimage-exiftool-perl** — [https://exiftool.org/](https://exiftool.org/)  
-  Lectura y manipulación de metadatos EXIF (muy útil en forense digital).
+  Reads and edits EXIF metadata (very handy in digital forensics and OSINT).
 
 - **imagemagick** — [https://imagemagick.org/](https://imagemagick.org/)  
-  Procesamiento de imágenes, útil en retos forenses.
+  Image processing, useful in forensics challenges.
 
 - **graphicsmagick** — [http://www.graphicsmagick.org/](http://www.graphicsmagick.org/)  
-  Alternativa ligera a ImageMagick.
+  Lightweight alternative to ImageMagick.
 
 ---
 
-## Redes / Seguridad de red
+## Networking / network security
 
 - **bind9-host** — [https://www.isc.org/bind/](https://www.isc.org/bind/)  
-  Herramientas DNS (útiles para enumeración).
+  DNS tools (useful for enumeration).
 
 - **bind9-dnsutils** — [https://www.isc.org/bind/](https://www.isc.org/bind/)  
-  Incluye `dig`, `nslookup`, etc.
+  Includes `dig`, `nslookup`, etc.
 
 - **iputils-ping** — [https://github.com/iputils/iputils](https://github.com/iputils/iputils)  
-  Diagnóstico de red.
+  Network diagnostics.
 
 - **iproute2** — [https://wiki.linuxfoundation.org/networking/iproute2](https://wiki.linuxfoundation.org/networking/iproute2)  
-  Herramientas avanzadas de red.
+  Advanced networking tools.
 
 ---
 
-## Seguridad del sistema / aislamiento
+## System security / isolation
 
 - **apparmor** — [https://wiki.ubuntu.com/AppArmor](https://wiki.ubuntu.com/AppArmor)  
   Mandatory Access Control (MAC).
 
 - **bubblewrap** — [https://github.com/containers/bubblewrap](https://github.com/containers/bubblewrap)  
-  Sandbox para aislar procesos.
+  Sandbox to isolate processes.
 
 ---
 
-## Utilidades para CTFs
+## CTF utilities
 
 - **file** — [https://man7.org/linux/man-pages/man1/file.1.html](https://man7.org/linux/man-pages/man1/file.1.html)  
-  Identificación de tipos de archivo.
+  Identifies file types.
 
 - **strings (via binutils)** — [https://www.gnu.org/software/binutils/](https://www.gnu.org/software/binutils/)  
-  Extraer texto de binarios.
+  Extracts readable text from binaries.
 
 - **objdump / readelf (via binutils)** — [https://www.gnu.org/software/binutils/](https://www.gnu.org/software/binutils/)  
-  Análisis de binarios.
+  Binary analysis.
 
 ---
 
-# Script de instalación de herramientas de ciberseguridad
+# Install script
 
-Script para instalar todas las herramientas anteriores (Debian/Ubuntu/Kali):
+Script that installs the packages above (Debian/Ubuntu/Kali):
 
 **[`install-tools.sh`](install-tools.sh)**
-1. **Descargar el archivo**  
-2. Darle permisos de ejecución:  
+
+1. **Download the file**
+2. Make it executable:
    ```bash
    chmod +x install-tools.sh
    ```
-3. **Ejecutarlo** con:  
+3. **Run it**:
    ```bash
    ./install-tools.sh
    ```

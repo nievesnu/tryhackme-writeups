@@ -1,4 +1,4 @@
-# Road Map
+# Roadmap
 
 ```
 Pre Security
@@ -10,12 +10,12 @@ SOC
 Pentesting
 ```
 
-# 1\. Pre-Security
+# 1. Pre Security
 
- **Objective:** construir una base sólida sobre ordenadores, sistemas operativos, redes y conceptos fundamentales de ciberseguridad.
+**Goal:** build a solid base on computers, operating systems, networking and core cyber security concepts.
 
 ```
-Pre-Security
+Pre Security
 │
 ├── Cyber Security Introduction
 │
@@ -37,51 +37,36 @@ Pre-Security
     └── The CIA Triad
 ```
 
- Esta etapa representa los fundamentos sobre los que se construyen los conocimientos posteriores.
+This stage is the foundation everything else is built on.
 
 ---
 
- # 2\. Cyber Security 101
+# 2. Cyber Security 101
 
- **Objective:** ampliar los fundamentos y comenzar a trabajar con sistemas, redes, herramientas ofensivas y defensivas.
+**Goal:** go beyond the fundamentals and start working with systems, networks, and offensive and defensive tools.
 
 ```
 Cyber Security 101
 │
 ├── 1. Start Your Cyber Security Journey
-│
 ├── 2. Linux Fundamentals
-│
 ├── 3. Windows & Active Directory
-│
 ├── 4. Command Line
-│
 ├── 5. Networking
-│
 ├── 6. Cryptography
-│
 ├── 7. Exploitation Basics
-│
 ├── 8. Web Hacking
-│
 ├── 9. Offensive Security Tooling
-│
 ├── 10. Defensive Security
-│
 ├── 11. Security Solutions
-│
 └── 12. Defensive Security Tooling
 ```
 
- La documentación de cada módulo se encuentra dentro de:
-
-```
-cyber-security-101/
-```
+My notes for each module are in [`cyber-security-101/`](cyber-security-101).
 
 ---
 
- # 3\. Defensive & Offensive Security.
+# 3. Defensive & Offensive Security
 
 ```
                          CYBERSECURITY
@@ -96,70 +81,38 @@ cyber-security-101/
           Red Teaming       DFIR            DevSecOps
 ```
 
- ## Red Team / Pentesting
+## Red Team / Pentesting
 
 ```
-Pre-Security
-      ↓
-Cyber Security 101
-      ↓
-Jr Penetration Tester
-      ↓
-Web Application Pentesting
-      ↓
-Web Application Red Teaming
-      ↓
-Red Teaming
+Pre Security → Cyber Security 101 → Jr Penetration Tester → Web Application Pentesting → Web Application Red Teaming → Red Teaming
 ```
 
- Área centrada en evaluación de seguridad, enumeración, explotación, privilege escalation, web security y operaciones ofensivas.
+Security assessments, enumeration, exploitation, privilege escalation, web security and offensive operations.
+
+## Blue Team / SOC
+
+```
+Pre Security → Cyber Security 101 → SOC Level 1 → SOC Level 2 → Advanced Endpoint Investigations → Windows Incident Response & Forensics
+```
+
+Detection, alert triage, logs, SIEM, threat detection, incident response and forensics.
+
+## Security Engineering
+
+```
+Pre Security → Cyber Security 101 → Security Engineer → DevSecOps → Cloud Security
+```
+
+Secure infrastructure, system hardening, cloud, automation and DevSecOps.
 
 ---
 
- ## Blue Team / SOC
+# 4. Where I am now
+
+I'm building a solid base first, before specialising. My main direction is **Blue Team / SOC**, and I'm also exploring pentesting.
 
 ```
-Pre-Security
-      ↓
-Cyber Security 101
-      ↓
-SOC Level 1
-      ↓
-SOC Level 2
-      ↓
-Advanced Endpoint Investigations
-      ↓
-Windows Incident Response & Forensics
-```
-
- Área centrada en detección, análisis de alertas, logs, SIEM, threat detection, incident response y análisis forense.
-
----
-
- ## Security Engineering
-
-```
-Pre-Security
-      ↓
-Cyber Security 101
-      ↓
-Security Engineer
-      ↓
-DevSecOps
-      ↓
-Cloud Security
-```
-
- Área centrada en infraestructura segura, seguridad de sistemas, cloud, automatización y DevSecOps.
-
----
-
- # 4\. Current Progress
-
- Actualmente estoy construyendo primero una base sólida antes de especializarme.
-
-```
-Pre-Security
+Pre Security
     │
     ├── Operating Systems
     ├── Networking
@@ -178,4 +131,4 @@ Pre-Security
             └── Defensive Security
 ```
 
- Las rooms completadas y su documentación están en las carpetas [`pre-security/`](pre-security), [`cyber-security-101/`](cyber-security-101) y [`challenges/`](challenges).
+The rooms I've completed are documented in [`pre-security/`](pre-security), [`cyber-security-101/`](cyber-security-101) and [`challenges/`](challenges).

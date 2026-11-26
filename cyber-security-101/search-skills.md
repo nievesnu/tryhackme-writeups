@@ -11,16 +11,16 @@ Finds:
 - Identified PoC scripts in GitHub repositories.
 
 <details>
-<summary>Shodan Filters (Tabla Simplificada)</summary>
+<summary>Shodan Filters (Quick Reference)</summary>
 
 <br>
 
-| Filtro | Descripción | Ejemplo |
+| Filter | Description | Example |
 |--------|-------------|---------|
-| country | Limitar por país | `country:IE` |
+| country | Limit by country | `country:IE` |
 | port | Filtrar por puerto o rango | `port:22` |
-| org | Organización / ASN | `org:AS7224` |
-| hostname | Coincidir dominio/host | `hostname:fakebank.thm` |
+| org | Organisation / ASN | `org:AS7224` |
+| hostname | Match domain/host | `hostname:fakebank.thm` |
 
 <br>
 
