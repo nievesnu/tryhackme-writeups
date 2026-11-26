@@ -19,17 +19,33 @@ This room introduces core networking concepts essential for cybersecurity and sy
 The OSI Model is a **7‑layer framework** describing how data moves through a network.
 
 ### Q2.1: Which layer connects one application to another?  
-**A: Layer 4 (Transport)**
+<details>
+<summary>Answer</summary>
 
+Layer 4 (Transport)
+
+</details>
 ### Q2.2: Which layer routes packets to the proper network?  
-**A: Layer 3 (Network)**
+<details>
+<summary>Answer</summary>
 
+Layer 3 (Network)
+
+</details>
 ### Q2.3: Which layer encodes application data?  
-**A: Layer 6 (Presentation)**
+<details>
+<summary>Answer</summary>
 
+Layer 6 (Presentation)
+
+</details>
 ### Q2.4: Which layer transfers data between hosts on the same network segment?  
-**A: Layer 2 (Data Link)**
+<details>
+<summary>Answer</summary>
 
+Layer 2 (Data Link)
+
+</details>
 ---
 
 ## Task 3 — TCP/IP Model
@@ -37,11 +53,19 @@ The OSI Model is a **7‑layer framework** describing how data moves through a n
 The TCP/IP model is a simplified, practical version of the OSI model used in real networks.
 
 ### Q3.1: To which layer does HTTP belong?  
-**A: Application Layer**
+<details>
+<summary>Answer</summary>
 
+Application Layer
+
+</details>
 ### Q3.2: How many OSI layers does the TCP/IP Application layer cover?  
-**A: 3**
+<details>
+<summary>Answer</summary>
 
+3
+
+</details>
 ---
 
 ## Task 4 — IP Addresses and Subnets
@@ -60,8 +84,12 @@ b) 10.20.141.132
 c) 49.69.147.197  
 d) 172.23.182.251  
 
-**A: 49.69.147.197**
+<details>
+<summary>Answer</summary>
 
+49.69.147.197
+
+</details>
 ### Q4.2: Which IP address is NOT valid?  
 Options:  
 a) 192.168.250.15  
@@ -69,8 +97,12 @@ b) 192.168.254.17
 c) 192.168.305.19  
 d) 192.168.199.13  
 
-**A: 192.168.305.19**
+<details>
+<summary>Answer</summary>
 
+192.168.305.19
+
+</details>
 ---
 
 ## Task 5 — UDP and TCP
@@ -78,11 +110,19 @@ d) 192.168.199.13
 TCP and UDP are transport‑layer protocols providing end‑to‑end communication.
 
 ### Q5.1: Which protocol requires a three‑way handshake?  
-**A: TCP**
+<details>
+<summary>Answer</summary>
 
+TCP
+
+</details>
 ### Q5.2: Approximate number of port numbers (in thousands)?  
-**A: 65**
+<details>
+<summary>Answer</summary>
 
+65
+
+</details>
 ---
 
 ## Task 6 — Encapsulation
@@ -90,14 +130,26 @@ TCP and UDP are transport‑layer protocols providing end‑to‑end communicati
 Encapsulation is the process of wrapping data with headers/trailers at each layer.
 
 ### Q6.1: On WiFi, within what is an IP packet encapsulated?  
-**A: Frame**
+<details>
+<summary>Answer</summary>
 
+Frame
+
+</details>
 ### Q6.2: What is the UDP data unit that encapsulates application data?  
-**A: Datagram**
+<details>
+<summary>Answer</summary>
 
+Datagram
+
+</details>
 ### Q6.3: What is the TCP data unit that encapsulates application data?  
-**A: Segment**
+<details>
+<summary>Answer</summary>
 
+Segment
+
+</details>
 ---
 
 ## Task 7 — Telnet
@@ -105,11 +157,19 @@ Encapsulation is the process of wrapping data with headers/trailers at each laye
 Telnet allows connecting to remote ports and interacting with services such as HTTP, SMTP, and echo.
 
 ### Q7.1: Use Telnet to connect to the web server on MACHINE_IP. What is the HTTP server name and version?  
-**A: lighttpd/1.4.63**
+<details>
+<summary>Answer</summary>
 
+lighttpd/1.4.63
+
+</details>
 ### Q7.2: What flag did you get when viewing the page?  
-**A: THM{TELNET_MASTER}**
+<details>
+<summary>Answer</summary>
 
+THM{TELNET_MASTER}
+
+</details>
 ---
 
 ## Task 8 — Conclusion

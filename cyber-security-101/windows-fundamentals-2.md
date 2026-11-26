@@ -29,17 +29,33 @@ MSConfig Tabs:
 - **Tools** — Launch diagnostic utilities  
 
 ### Q1: What service lists Systems Internals as the manufacturer?  
-A: PsShutdown
+<details>
+<summary>Answer</summary>
 
+PsShutdown
+
+</details>
 ### Q2: Whom is the Windows license registered to?  
-A: Windows User
+<details>
+<summary>Answer</summary>
 
+Windows User
+
+</details>
 ### Q3: What is the command for Windows Troubleshooting?  
-A: `C:\Windows\System32\control.exe /name Microsoft.Troubleshooting`
+<details>
+<summary>Answer</summary>
 
+`C:\Windows\System32\control.exe /name Microsoft.Troubleshooting`
+
+</details>
 ### Q4: What command opens the Control Panel?  
-A: `control.exe`
+<details>
+<summary>Answer</summary>
 
+`control.exe`
+
+</details>
 ---
 
 ## 3. Change UAC Settings
@@ -48,8 +64,12 @@ User Account Control (UAC) prevents unauthorized system changes.
 The UAC Settings tool adjusts notification levels.
 
 ### Q1: What is the command to open UAC Settings?  
-A: `UserAccountControlSettings.exe`
+<details>
+<summary>Answer</summary>
 
+`UserAccountControlSettings.exe`
+
+</details>
 ---
 
 ## 4. Computer Management (compmgmt.msc)
@@ -69,14 +89,26 @@ Computer Management consolidates administrative tools:
 - WMI Control  
 
 ### Q5: What is the command to open Computer Management?  
-A: `compmgmt.msc`
+<details>
+<summary>Answer</summary>
 
+`compmgmt.msc`
+
+</details>
 ### Q6: At what time does GoogleUpdateTaskMachineUA run daily?  
-A: 6:15 AM
+<details>
+<summary>Answer</summary>
 
+6:15 AM
+
+</details>
 ### Q7: What is the name of the hidden shared folder?  
-A: sh4r3dF0Ld3r
+<details>
+<summary>Answer</summary>
 
+sh4r3dF0Ld3r
+
+</details>
 ---
 
 ## 5. System Information (msinfo32)
@@ -93,14 +125,26 @@ Sections:
 Environment Variables store OS paths such as `%windir%` and `%SystemRoot%`.
 
 ### Q8: What is the command to open System Information?  
-A: `msinfo32.exe`
+<details>
+<summary>Answer</summary>
 
+`msinfo32.exe`
+
+</details>
 ### Q9: What is listed under System Name?  
-A: THM-WINFUN2
+<details>
+<summary>Answer</summary>
 
+THM-WINFUN2
+
+</details>
 ### Q10: What is the value for ComSpec?  
-A: `%SystemRoot%\system32\cmd.exe`
+<details>
+<summary>Answer</summary>
 
+`%SystemRoot%\system32\cmd.exe`
+
+</details>
 ---
 
 ## 6. Resource Monitor (resmon)
@@ -113,8 +157,12 @@ Resource Monitor provides real‑time monitoring of:
 - Network connections  
 
 ### Q11: What is the command to open Resource Monitor?  
-A: `resmon.exe`
+<details>
+<summary>Answer</summary>
 
+`resmon.exe`
+
+</details>
 ---
 
 ## 7. Command Prompt (cmd.exe)
@@ -132,11 +180,19 @@ net help
 ```
 
 ### Q12: What is the full command for Internet Protocol Configuration in MSConfig Tools?  
-A: `C:\Windows\System32\cmd.exe /k %windir%\system32\ipconfig.exe`
+<details>
+<summary>Answer</summary>
 
+`C:\Windows\System32\cmd.exe /k %windir%\system32\ipconfig.exe`
+
+</details>
 ### Q13: How do you show detailed IP configuration?  
-A: `ipconfig /all`
+<details>
+<summary>Answer</summary>
 
+`ipconfig /all`
+
+</details>
 ---
 
 ## 8. Registry Editor
@@ -151,8 +207,12 @@ Root keys include:
 Editing the registry incorrectly can cause system instability.
 
 ### Q14: What is the command to open the Registry Editor?  
-A: `regedt32.exe`
+<details>
+<summary>Answer</summary>
 
+`regedt32.exe`
+
+</details>
 ---
 
 ## Summary

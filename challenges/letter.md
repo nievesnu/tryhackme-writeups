@@ -23,7 +23,12 @@ Answer format: *****
 We need to decode the barcode from letter.png.  
 How? The envelope is from La Poste, so we need a postal code from France coded into bars and then reverse-engineer it to our own barcode.  
 Or find a [web](https://www.dcode.fr/french-postal-barcode) page that does that for you, or do it by hand using the table provided on the website.  
-The result is 29760.
+<details>
+<summary>Answer</summary>
+
+29760
+
+</details>
 
 What is the flag?
 
@@ -39,4 +44,9 @@ I just searched *L'Ouest-Éclair une catastrophe sur du Finistère*, so we have 
 
 I did a search of the number 15 because that's the youngest age I could think of for someone going to the sea, and I found Gourlaouen Yves Marie, 15 years old, and I tried him, that's the flag.
 
-Flag: TryHackMe{Yves-Marie_Gourlaouen_15}
+<details>
+<summary>🚩 Flag</summary>
+
+`TryHackMe{Yves-Marie_Gourlaouen_15}`
+
+</details>

@@ -105,19 +105,17 @@
 
 ---
 
----
-
 # Script de instalación de herramientas de ciberseguridad
 
-Aquí está el script donde instalar todas las herramientas:
+Script para instalar todas las herramientas anteriores (Debian/Ubuntu/Kali):
 
-**`tools/ciberseguridad.sh`**
+**[`install-tools.sh`](install-tools.sh)**
 1. **Descargar el archivo**  
 2. Darle permisos de ejecución:  
    ```bash
-   chmod +x ciberseguridad.sh
+   chmod +x install-tools.sh
    ```
 3. **Ejecutarlo** con:  
    ```bash
-   ./ciberseguridad.sh
+   ./install-tools.sh
    ```

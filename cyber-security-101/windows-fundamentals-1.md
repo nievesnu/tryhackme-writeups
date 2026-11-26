@@ -23,8 +23,12 @@ Windows 10/11 typically come in **Home** and **Pro** editions.
 Key difference relevant to cybersecurity:
 
 **Q1: What encryption can you enable on Pro that you can’t enable in Home?**  
-**A: BitLocker**
+<details>
+<summary>Answer</summary>
 
+BitLocker
+
+</details>
 BitLocker provides full‑disk encryption to protect data on lost or stolen devices.
 
 ---
@@ -39,14 +43,26 @@ Windows uses a Graphical User Interface (GUI) composed of:
 - Notification Area  
 
 ### Q1: Which selection hides the Search box?  
-A: Hidden
+<details>
+<summary>Answer</summary>
 
+Hidden
+
+</details>
 ### Q2: Which selection hides the Task View button?  
-A: Show Task View button (toggle off)
+<details>
+<summary>Answer</summary>
 
+Show Task View button (toggle off)
+
+</details>
 ### Q3: Besides Clock and Network, what other icon appears in the Notification Area?  
-A: Action Center
+<details>
+<summary>Answer</summary>
 
+Action Center
+
+</details>
 ---
 
 ## 4. The File System
@@ -61,8 +77,12 @@ NTFS supports:
 - Encryption  
 
 ### Q1: What is the meaning of NTFS?  
-A: New Technology File System
+<details>
+<summary>Answer</summary>
 
+New Technology File System
+
+</details>
 ---
 
 ## 5. The Windows\System32 Folder
@@ -71,8 +91,12 @@ The Windows directory contains core OS files.
 Windows uses environment variables to reference system paths.
 
 ### Q1: What is the system variable for the Windows folder?  
-A: %windir%
+<details>
+<summary>Answer</summary>
 
+%windir%
+
+</details>
 System32 contains essential executables and libraries required for Windows operation.
 
 ---
@@ -88,17 +112,33 @@ User profiles are stored in `C:\Users`.
 User and group management is done via `lusrmgr.msc`.
 
 ### Q1: What is the name of the other user account?  
-A: tryhackmebilly
+<details>
+<summary>Answer</summary>
 
+tryhackmebilly
+
+</details>
 ### Q2: What groups is this user a member of?  
-A: Remote Desktop Users, Users
+<details>
+<summary>Answer</summary>
 
+Remote Desktop Users, Users
+
+</details>
 ### Q3: What built‑in account is for guest access?  
-A: Guest
+<details>
+<summary>Answer</summary>
 
+Guest
+
+</details>
 ### Q4: What is the account description?  
-A: Built‑in account for guest access to the computer/domain
+<details>
+<summary>Answer</summary>
 
+Built‑in account for guest access to the computer/domain
+
+</details>
 ---
 
 ## 7. User Account Control (UAC)
@@ -106,8 +146,12 @@ A: Built‑in account for guest access to the computer/domain
 UAC prevents unauthorized system changes by requiring elevation for administrative tasks.
 
 ### Q1: What does UAC mean?  
-A: User Account Control
+<details>
+<summary>Answer</summary>
 
+User Account Control
+
+</details>
 ---
 
 ## 8. Settings and Control Panel
@@ -118,8 +162,12 @@ Windows provides two configuration interfaces:
 - **Control Panel** — traditional, detailed configuration  
 
 ### Q1: In Small icons view, what is the last setting listed?  
-A: Windows Defender Firewall
+<details>
+<summary>Answer</summary>
 
+Windows Defender Firewall
+
+</details>
 ---
 
 ## 9. Task Manager
@@ -128,8 +176,12 @@ Task Manager monitors system performance and manages processes.
 It displays CPU, RAM, disk, and network usage.
 
 ### Q1: What is the keyboard shortcut to open Task Manager?  
-A: Ctrl+Shift+Esc
+<details>
+<summary>Answer</summary>
 
+Ctrl+Shift+Esc
+
+</details>
 ---
 
 ## Summary

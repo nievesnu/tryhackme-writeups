@@ -76,7 +76,7 @@ Cyber Security 101
  La documentación de cada módulo se encuentra dentro de:
 
 ```
-courses/TryHackMe/Cibersecurity101
+cyber-security-101/
 ```
 
 ---
@@ -178,8 +178,4 @@ Pre-Security
             └── Defensive Security
 ```
 
- Las rooms completadas y su documentación se encuentran dentro de:
-
-```
-courses/TryHackMe/
-```
+ Las rooms completadas y su documentación están en las carpetas [`pre-security/`](pre-security), [`cyber-security-101/`](cyber-security-101) y [`challenges/`](challenges).

@@ -1,4 +1,4 @@
-#[Overheard at Breakfast](https://tryhackme.com/room/hh-overheardatbreakfast-6f01793c)
+# [Overheard at Breakfast](https://tryhackme.com/room/hh-overheardatbreakfast-6f01793c)
 This is part of the Hacker Holidays series. 
 It is a short OSINT challenge that asks to analyze a conversation, extract its identifying details, locate a hidden account, and retrieve the flag.
 
@@ -13,7 +13,14 @@ With a simple online search i found that the web was [gravatar](https://es.grava
 
 This is an alphanumeric hash: VEhNe1MzY3JlVF9QcjBmaWwzX0g0c19iMzNuX0lkZW50MWZpM2R9
 I went to CyberChef and dehashed it from Base64.
-Submit the flag: THM{S3creT_Pr0fil3_H4s_b33n_Ident1fi3d}
+Submit the flag:
+
+<details>
+<summary>🚩 Flag</summary>
+
+`THM{S3creT_Pr0fil3_H4s_b33n_Ident1fi3d}`
+
+</details>
 📸 @0xMia's STORY
  
 @0xMia

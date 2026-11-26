@@ -286,7 +286,7 @@ Post‑quantum algorithms (Kyber, Dilithium) are being standardized.
 
 ---
 
-## 1Tools Used
+## Tools Used
 
 <details>
 <summary><strong>Tools Used in This Room</strong></summary>
@@ -367,4 +367,29 @@ A: delicious
 A: Pineapple
 </details>
 
----
+<details>
+<summary><strong>Questions & Answers (updated room version, tasks 1–6)</strong></summary>
+
+Task 1 — Introduction  
+Q1) I’m ready to start learning about cryptography!: No answer needed  
+
+Task 2 — Importance of Cryptography  
+Q2) What is the standard required for handling credit card information?: PCI DSS  
+
+Task 3 — Plaintext to Ciphertext  
+Q3) What do you call the encrypted plaintext?: ciphertext  
+Q4) What do you call the process that returns the plaintext?: decryption  
+
+Task 4 — Historical Ciphers  
+Q5) Knowing that *XRPCTCRGNEI* was encrypted using Caesar Cipher, what is the original plaintext?: ICANENCRYPT  
+
+Task 5 — Types of Encryption  
+Q6) Should you trust DES?: Nay  
+Q7) When was AES adopted as an encryption standard?: 2001  
+
+Task 6 — Basic Math  
+Q8) What’s `1001 ⊕ 1010`?: 0011  
+Q9) What’s `118613842 % 9091`?: 3565  
+Q10) What’s `60 % 12`?: 0  
+
+</details>

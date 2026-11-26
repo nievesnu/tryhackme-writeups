@@ -8,8 +8,12 @@ Room: https://tryhackme.com/room/windowscommandline
 Windows includes a built‑in command‑line interpreter used for administration, troubleshooting, and automation.
 
 ### Q1: What is the default command line interpreter in Windows?  
-**A: cmd.exe**
+<details>
+<summary>Answer</summary>
 
+cmd.exe
+
+</details>
 ---
 
 ## Task 2 — Basic System Information
@@ -20,11 +24,19 @@ Useful commands:
 - `systeminfo` — detailed system information  
 
 ### Q1: What is the OS version of the Windows VM?  
-**A: 10.0.20348.2655**
+<details>
+<summary>Answer</summary>
 
+10.0.20348.2655
+
+</details>
 ### Q2: What is the hostname of the Windows VM?  
-**A: WINSRV2022-CORE**
+<details>
+<summary>Answer</summary>
 
+WINSRV2022-CORE
+
+</details>
 ---
 
 ## Task 3 — Network Troubleshooting
@@ -37,14 +49,26 @@ Key commands:
 - `netstat -b` — associated processes  
 
 ### Q1: Which command shows the MAC address?  
-**A: ipconfig /all**
+<details>
+<summary>Answer</summary>
 
+ipconfig /all
+
+</details>
 ### Q2: What process is listening on port 3389?  
-**A: TermService**
+<details>
+<summary>Answer</summary>
 
+TermService
+
+</details>
 ### Q3: What is the subnet mask?  
-**A: 255.255.0.0**
+<details>
+<summary>Answer</summary>
 
+255.255.0.0
+
+</details>
 ---
 
 ## Task 4 — File and Disk Management
@@ -56,8 +80,12 @@ Useful commands:
 - `type` — display file contents  
 
 ### Q1: What are the file contents in `C:\Treasure\Hunt`?  
-**A: THM{CLI_POWER}**
+<details>
+<summary>Answer</summary>
 
+THM{CLI_POWER}
+
+</details>
 ---
 
 ## Task 5 — Task and Process Management
@@ -69,11 +97,19 @@ Useful commands:
 - `taskkill /PID X` — terminate a process by PID  
 
 ### Q1: Command to find running processes related to notepad.exe?  
-**A: tasklist /FI "imagename eq notepad.exe"**
+<details>
+<summary>Answer</summary>
 
+tasklist /FI "imagename eq notepad.exe"
+
+</details>
 ### Q2: Command to kill the process with PID 1516?  
-**A: taskkill /PID 1516**
+<details>
+<summary>Answer</summary>
 
+taskkill /PID 1516
+
+</details>
 ---
 
 ## Task 6 — Conclusion (Shutdown Commands)
@@ -85,11 +121,19 @@ Useful commands:
 - `shutdown /a` — abort shutdown  
 
 ### Q1: Command to restart a system?  
-**A: shutdown /r**
+<details>
+<summary>Answer</summary>
 
+shutdown /r
+
+</details>
 ### Q2: Command to abort a scheduled shutdown?  
-**A: shutdown /a**
+<details>
+<summary>Answer</summary>
 
+shutdown /a
+
+</details>
 ---
 
 ## Summary
