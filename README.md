@@ -4,15 +4,15 @@
 ![Rooms](https://img.shields.io/badge/rooms-30%2B-informational)
 ![Focus](https://img.shields.io/badge/focus-Blue%20Team%20%2F%20SOC-1f6feb)
 
-🇬🇧 Hands-on documentation of the TryHackMe rooms and challenges I have completed. Each write-up records **what I learned, the tools I used and how I solved the tasks**. Flags and answers are always hidden in a collapsible block, so the method can be read without spoiling the room.
+**EN** · Hands-on documentation of the TryHackMe rooms and challenges I have completed. Each write-up records **what I learned, the tools I used and how I solved the tasks**. Flags and answers are always hidden in a collapsible block, so the method can be read without spoiling the room.
 
-🇪🇸 Documentación práctica de las rooms y retos de TryHackMe que he completado. Cada write-up recoge **lo que aprendí, las herramientas que usé y cómo resolví las tareas**. Las flags y respuestas están siempre ocultas en un desplegable, para poder leer el método sin destripar la room.
+**ES** · Documentación práctica de las rooms y retos de TryHackMe que he completado. Cada write-up recoge **lo que aprendí, las herramientas que usé y cómo resolví las tareas**. Las flags y respuestas están siempre ocultas en un desplegable, para poder leer el método sin destripar la room.
 
 ---
 
 ## ⭐ CTF & OSINT challenges · Retos CTF y OSINT
 
-| Challenge · Reto | Type · Tipo | 🇬🇧 What it shows | 🇪🇸 Qué demuestra |
+| Challenge · Reto | Type · Tipo | **EN** · What it shows | **ES** · Qué demuestra |
 |---|---|---|---|
 | [Letter](challenges/letter.md) | OSINT / CTF | Decoding a French postal barcode, translating clues and searching 1925 press archives to identify a person | Decodificar un código de barras postal francés, traducir pistas y buscar en hemerotecas de 1925 para identificar a una persona |
 | [Digital Footprint](challenges/digital-footprint.md) | OSINT | EXIF metadata with ExifTool, geolocation, Wayback Machine and username pivoting | Metadatos EXIF con ExifTool, geolocalización, Wayback Machine y pivotar desde un nombre de usuario |
@@ -47,7 +47,7 @@
 
 `Linux CLI` `Windows CMD` `Nmap` `Telnet` `dig / nslookup` `dirb` `Metasploit` `John the Ripper` `OpenSSL` `GPG` `CyberChef` `ExifTool` `Shodan` `VirusTotal` `Wayback Machine`
 
-🇬🇧 My Linux install script for these tools is in [`setup/`](setup/tools.md). · 🇪🇸 Mi script de instalación en Linux está en [`setup/`](setup/tools.md).
+**EN** · My Linux install script for these tools is in [`setup/`](setup/tools.md). · **ES** · Mi script de instalación en Linux está en [`setup/`](setup/tools.md).
 
 ## 🧭 Roadmap · Hoja de ruta
 
